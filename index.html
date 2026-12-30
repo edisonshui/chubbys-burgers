@@ -174,6 +174,14 @@ button { font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: tra
   transition-duration: 0.08s !important;
 }
 
+/* ── Official site bar ──────────────────────────────── */
+.official-bar {
+  display: block; padding: 9px 16px;
+  background: var(--navy); color: #fff;
+  font-size: 13px; line-height: 1.4; text-align: center; text-decoration: none;
+}
+.official-bar span { text-decoration: underline; text-underline-offset: 3px; }
+
 /* ── Nav ────────────────────────────────────────────── */
 .nav {
   position: sticky; top: 0; z-index: 50;
@@ -523,6 +531,8 @@ button { font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: tra
 </head>
 <body>
 
+<a class="official-bar" href="https://chubbysburgerco.com/">Student project. Visit the official site: <span>chubbysburgerco.com</span></a>
+
 <!-- Nav -->
 <nav class="nav" id="nav" aria-label="Site navigation">
   <div class="nav__inner">
@@ -531,7 +541,7 @@ button { font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: tra
     </a>
     <div class="nav__links" role="list">
       <a class="nav__link" href="#menu" role="listitem">Menu</a>
-      <a class="nav__link" href="#loc" role="listitem">Hours &amp; Location</a>
+      <a class="nav__link" href="#loc" role="listitem">Location</a>
       <button class="btn btn--primary nav__order js-order" role="listitem">Order Now</button>
     </div>
     <button
@@ -548,7 +558,7 @@ button { font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: tra
   <div class="nav__mobile" id="mobile-menu" aria-label="Mobile navigation">
     <div class="nav__mobile-inner">
       <a class="nav__mlink js-mlink" href="#menu">Menu</a>
-      <a class="nav__mlink js-mlink" href="#loc">Hours &amp; Location</a>
+      <a class="nav__mlink js-mlink" href="#loc">Location</a>
       <button class="nav__mlink js-order js-mlink">Order Now</button>
     </div>
   </div>
@@ -629,16 +639,16 @@ button { font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: tra
 <section id="loc" class="loc">
   <div class="section__head reveal">
     <span class="eyebrow">Find Us</span>
-    <h2 class="section__title">Hours &amp; Location</h2>
+    <h2 class="section__title">Location</h2>
   </div>
   <div class="loc__grid reveal-stagger">
     <div class="loc__col">
       <h4>Hours</h4>
-      <p>Monday – Friday<br>11am – 7pm</p>
-      <p>Saturday – Sunday<br>11am – 6pm</p>
+      <p>See current hours on the official site.</p>
+      <a href="https://chubbysburgerco.com/" class="link">chubbysburgerco.com</a>
     </div>
     <div class="loc__col">
-      <h4>Location</h4>
+      <h4>Address</h4>
       <p>Inside Uwajimaya Food Court</p>
       <p>600 S Weller St<br>Seattle, WA 98104</p>
       <p class="loc__muted">Chinatown-International District</p>
@@ -671,7 +681,7 @@ button { font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: tra
   <div class="footer__cols">
     <div class="footer__col">
       <h4>Hours</h4>
-      <p>Mon–Fri: 11am–7pm<br>Sat–Sun: 11am–6pm</p>
+      <a href="https://chubbysburgerco.com/">See chubbysburgerco.com</a>
     </div>
     <div class="footer__col">
       <h4>Location</h4>
@@ -847,20 +857,6 @@ button { font-family: inherit; cursor: pointer; -webkit-tap-highlight-color: tra
     "postalCode": "98104",
     "addressCountry": "US"
   },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-      "opens": "11:00",
-      "closes": "19:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Saturday","Sunday"],
-      "opens": "11:00",
-      "closes": "18:00"
-    }
-  ],
   "hasMap": "https://maps.google.com/?q=600+S+Weller+St+Seattle+WA+98104",
   "hasMenu": {
     "@type": "Menu",
